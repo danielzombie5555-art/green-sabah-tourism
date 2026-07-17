@@ -1,0 +1,1076 @@
+[
+{
+"id":1,
+"name":"Mount Kinabalu",
+"category":"Mountain",
+"location":"Kundasang, Sabah",
+"image":"https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800",
+"description":"Mount Kinabalu is the highest mountain in Malaysia and one of Sabah's most iconic natural attractions. Located within Kinabalu Park, this UNESCO World Heritage Site is famous for its breathtaking landscapes, unique ecosystems and extraordinary biodiversity. The mountain attracts thousands of visitors every year for hiking, nature exploration and photography. Sustainable management of Mount Kinabalu focuses on protecting fragile mountain ecosystems, conserving rare plant species and promoting responsible tourism practices among visitors.",
+"facts":"Mount Kinabalu reaches 4,095 metres above sea level and is home to more than 5,000 plant species, including rare orchids and the famous Rafflesia flower. It is considered one of the world's most important biological areas.",
+"activities":"Mountain climbing, hiking trails, bird watching, nature photography and exploring Kinabalu Park.",
+"tips":"Visitors should follow marked trails, avoid littering, respect wildlife and support conservation activities.",
+"ecoScore":95,
+"latitude":6.0753,
+"longitude":116.5583
+},
+
+
+{
+"id":2,
+"name":"Sipadan Island",
+"category":"Island",
+"location":"Semporna, Sabah",
+"image":"https://images.unsplash.com/photo-1544550285-f813152fb2fd?w=800",
+"description":"Sipadan Island is recognised as one of the world's most spectacular diving destinations. Located in the Celebes Sea, the island is surrounded by crystal-clear waters, coral reefs and diverse marine life. The island represents Sabah's commitment to marine conservation through controlled visitor access and protection of underwater ecosystems. Sustainable tourism practices help preserve the natural beauty of Sipadan for future generations.",
+"facts":"Sipadan is home to more than 3,000 species of fish and hundreds of coral species. Visitors can often encounter sea turtles, sharks and large schools of barracuda.",
+"activities":"Scuba diving, snorkelling, underwater photography and marine exploration.",
+"tips":"Never touch coral reefs, avoid single-use plastics and choose licensed diving operators.",
+"ecoScore":98,
+"latitude":4.1147,
+"longitude":118.6280
+},
+
+
+{
+"id":3,
+"name":"Danum Valley Conservation Area",
+"category":"Rainforest",
+"location":"Lahad Datu, Sabah",
+"image":"https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800",
+"description":"Danum Valley Conservation Area is one of the world's oldest tropical rainforests and an important centre for biodiversity conservation. The area protects thousands of plant and animal species including orangutans, pygmy elephants and many rare birds. Through scientific research, conservation programs and responsible ecotourism, Danum Valley demonstrates how tourism can support rainforest protection.",
+"facts":"The rainforest in Danum Valley is estimated to be over 130 million years old and remains one of the best-preserved lowland rainforests in Southeast Asia.",
+"activities":"Jungle trekking, wildlife observation, canopy walk, bird watching and environmental education.",
+"tips":"Visitors should respect wildlife, stay on designated paths and minimise environmental impact.",
+"ecoScore":100,
+"latitude":5.0195,
+"longitude":117.8050
+},
+
+
+{
+"id":4,
+"name":"Sepilok Orangutan Rehabilitation Centre",
+"category":"Wildlife Conservation",
+"location":"Sandakan, Sabah",
+"image":"https://images.unsplash.com/photo-1535338454770-8be927b5a00b?w=800",
+"description":"Sepilok Orangutan Rehabilitation Centre is a world-famous conservation facility dedicated to protecting and rehabilitating orphaned and injured orangutans. Established to rescue orangutans affected by habitat loss and illegal activities, the centre plays an important role in wildlife conservation and environmental education. Visitors can learn about rainforest protection and the importance of preserving Sabah's unique biodiversity.",
+"facts":"Sepilok has successfully rehabilitated hundreds of orangutans and provides a safe environment before they return to protected forests.",
+"activities":"Orangutan viewing, wildlife education programs, nature walks and photography.",
+"tips":"Maintain distance from animals, avoid loud noises and follow conservation centre guidelines.",
+"ecoScore":96,
+"latitude":5.8648,
+"longitude":118.0456
+},
+
+
+{
+"id":5,
+"name":"Kundasang",
+"category":"Highland Tourism",
+"location":"Ranau, Sabah",
+"image":"https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800",
+"description":"Kundasang is a beautiful highland destination located near Mount Kinabalu, offering cool weather, scenic landscapes and agricultural experiences. The area is famous for vegetable farms, local markets and panoramic views of the mountain. Sustainable tourism in Kundasang focuses on supporting local communities, promoting local products and maintaining the natural beauty of the highland environment.",
+"facts":"Kundasang is often called the 'New Zealand of Sabah' because of its green landscapes and cool climate. It is also one of Sabah's major agricultural areas.",
+"activities":"Farm visits, hiking, photography, visiting local markets and enjoying mountain views.",
+"tips":"Support local businesses, reduce waste and respect local communities.",
+"ecoScore":85,
+"latitude":5.9071,
+"longitude":116.7729
+},
+
+
+
+{
+"id":6,
+"name":"Kinabalu Park",
+"category":"National Park",
+"location":"Ranau, Sabah",
+"image":"https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800",
+"description":"Kinabalu Park is Malaysia's first UNESCO World Heritage Site and one of the most important biodiversity areas in Southeast Asia. The park protects the unique ecosystem surrounding Mount Kinabalu, featuring thousands of plant species, wildlife habitats and beautiful nature trails. It is an excellent destination for visitors interested in conservation, hiking and environmental education.",
+"facts":"Kinabalu Park contains more than 5,000 plant species and is one of the world's richest botanical areas.",
+"activities":"Nature walking, bird watching, hiking and botanical exploration.",
+"tips":"Follow park regulations, avoid disturbing wildlife and keep the environment clean.",
+"ecoScore":97,
+"latitude":6.0036,
+"longitude":116.5413
+},
+
+
+{
+"id":7,
+"name":"Poring Hot Spring",
+"category":"Nature",
+"location":"Ranau, Sabah",
+"image":"https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800",
+"description":"Poring Hot Spring is a popular natural attraction located near Kinabalu Park. The area offers relaxing hot spring pools, tropical rainforest surroundings and exciting activities such as canopy walks and waterfall exploration. It combines wellness tourism with nature conservation.",
+"facts":"The hot spring was developed during the Japanese occupation and remains one of Sabah's most visited attractions.",
+"activities":"Hot spring bathing, canopy walk, hiking and waterfall visits.",
+"tips":"Respect the natural environment and avoid leaving rubbish.",
+"ecoScore":88,
+"latitude":6.0385,
+"longitude":116.7009
+},
+
+
+{
+"id":8,
+"name":"Desa Dairy Farm",
+"category":"Highland",
+"location":"Kundasang, Sabah",
+"image":"https://images.unsplash.com/photo-1500595046743-cd271d694d30?w=800",
+"description":"Desa Dairy Farm is a scenic highland farm famous for its green landscapes, fresh dairy products and breathtaking views of Mount Kinabalu. The farm provides visitors with educational experiences about sustainable agriculture and local food production.",
+"facts":"The farm produces fresh milk and dairy products using modern farming methods.",
+"activities":"Farm tours, feeding animals, photography and tasting local dairy products.",
+"tips":"Support local agricultural products and follow farm guidelines.",
+"ecoScore":90,
+"latitude":5.9658,
+"longitude":116.6357
+},
+
+
+{
+"id":9,
+"name":"Tunku Abdul Rahman Marine Park",
+"category":"Marine Park",
+"location":"Kota Kinabalu, Sabah",
+"image":"https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800",
+"description":"Tunku Abdul Rahman Marine Park is a group of tropical islands located near Kota Kinabalu. The marine park offers beautiful beaches, coral reefs and diverse marine ecosystems while promoting responsible marine tourism.",
+"facts":"The park consists of five main islands including Gaya, Manukan, Sapi, Sulug and Mamutik.",
+"activities":"Island hopping, snorkelling, diving and beach activities.",
+"tips":"Protect coral reefs and avoid using harmful products in the ocean.",
+"ecoScore":92,
+"latitude":6.0167,
+"longitude":116.0167
+},
+
+
+{
+"id":10,
+"name":"Mabul Island",
+"category":"Island",
+"location":"Semporna, Sabah",
+"image":"https://images.unsplash.com/photo-1516690561799-46d8f74f9abf?w=800",
+"description":"Mabul Island is a tropical paradise famous for its beautiful beaches and world-class diving experiences. The island is well known for macro marine life and supports local communities through tourism activities.",
+"facts":"Mabul is one of the best destinations in the world for underwater photography.",
+"activities":"Scuba diving, snorkelling, island exploration and photography.",
+"tips":"Choose responsible diving operators and protect marine ecosystems.",
+"ecoScore":92,
+"latitude":4.2433,
+"longitude":118.6297
+},
+
+
+{
+"id":11,
+"name":"Kota Kinabalu City Mosque",
+"category":"Culture",
+"location":"Kota Kinabalu, Sabah",
+"image":"https://images.unsplash.com/photo-1564769625905-50e93615e769?w=800",
+"description":"Kota Kinabalu City Mosque is one of Sabah's most iconic landmarks. Known as the Floating Mosque, it attracts visitors with its beautiful architecture and peaceful surroundings. The site represents Sabah's cultural and religious heritage.",
+"facts":"The mosque appears to float during high tide because it is surrounded by a lagoon.",
+"activities":"Photography, cultural visits and sightseeing.",
+"tips":"Respect local customs and dress appropriately when visiting.",
+"ecoScore":80,
+"latitude":5.9979,
+"longitude":116.0735
+},
+
+
+{
+"id":12,
+"name":"Mari Mari Cultural Village",
+"category":"Culture",
+"location":"Kota Kinabalu, Sabah",
+"image":"https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=800",
+"description":"Mari Mari Cultural Village provides visitors with an immersive experience of Sabah's indigenous cultures. The village showcases traditional houses, customs, food preparation methods and lifestyle practices of different ethnic groups.",
+"facts":"Visitors can learn about Sabah's Kadazan-Dusun, Bajau and Murut heritage.",
+"activities":"Cultural demonstrations, traditional food tasting and village tours.",
+"tips":"Respect cultural practices and local communities.",
+"ecoScore":85,
+"latitude":6.0833,
+"longitude":116.1667
+},
+
+
+{
+"id":13,
+"name":"Tip of Borneo",
+"category":"Beach & Landscape",
+"location":"Kudat, Sabah",
+"image":"https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800",
+"description":"The Tip of Borneo is a dramatic coastal attraction located at the northernmost point of Sabah. It offers spectacular ocean views, beautiful beaches and a peaceful environment away from city life.",
+"facts":"It is the meeting point between the South China Sea and Sulu Sea.",
+"activities":"Photography, sunset viewing and beach exploration.",
+"tips":"Protect coastal areas and avoid damaging natural surroundings.",
+"ecoScore":90,
+"latitude":7.0573,
+"longitude":116.7322
+},
+
+
+{
+"id":14,
+"name":"Gomantong Cave",
+"category":"Nature",
+"location":"Sandakan, Sabah",
+"image":"https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=800",
+"description":"Gomantong Cave is the largest cave system in Sabah and an important ecological site. The cave is famous for its unique limestone formations and wildlife ecosystem including bats and swiftlets.",
+"facts":"The cave is an important source of edible bird nests harvested sustainably.",
+"activities":"Cave exploration, wildlife observation and photography.",
+"tips":"Follow safety guidelines and avoid disturbing cave wildlife.",
+"ecoScore":87,
+"latitude":5.4708,
+"longitude":118.0705
+},
+
+
+{
+"id":15,
+"name":"Bornean Sun Bear Conservation Centre",
+"category":"Wildlife Conservation",
+"location":"Sandakan, Sabah",
+"image":"https://images.unsplash.com/photo-1549366021-9f761d450615?w=800",
+"description":"The Bornean Sun Bear Conservation Centre focuses on protecting the world's smallest bear species. The centre provides rehabilitation, conservation awareness and educational programs for visitors.",
+"facts":"The Bornean sun bear is only found in Southeast Asia and faces threats from habitat loss.",
+"activities":"Wildlife observation and conservation education.",
+"tips":"Support wildlife conservation efforts and avoid illegal wildlife products.",
+"ecoScore":95,
+"latitude":5.8655,
+"longitude":118.0455
+},
+
+
+{
+"id":16,
+"name":"Imbak Canyon Conservation Area",
+"category":"Rainforest",
+"location":"Tongod, Sabah",
+"image":"https://images.unsplash.com/photo-1511497584788-876760111969?w=800",
+"description":"Imbak Canyon Conservation Area is one of Sabah's most valuable rainforest conservation areas. Known as the 'Cradle of Sabah's Biodiversity', the area contains untouched tropical forests, waterfalls and diverse wildlife habitats. The conservation area plays an important role in protecting endangered species and supporting scientific research.",
+"facts":"Imbak Canyon covers more than 30,000 hectares of pristine rainforest and is home to many rare plants and animals.",
+"activities":"Jungle trekking, wildlife observation, waterfall visits and nature research tours.",
+"tips":"Follow conservation rules, avoid disturbing wildlife and minimise environmental impact.",
+"ecoScore":98,
+"latitude":5.0833,
+"longitude":117.1833
+},
+
+
+{
+"id":17,
+"name":"Maliau Basin Conservation Area",
+"category":"Rainforest",
+"location":"Sandakan, Sabah",
+"image":"https://images.unsplash.com/photo-1511497584788-876760111969?w=800",
+"description":"Maliau Basin Conservation Area is one of Sabah's most extraordinary natural wonders. Often called the 'Lost World of Sabah', this remote rainforest ecosystem contains unique landscapes, waterfalls and untouched biodiversity. It is an important destination for conservation, research and sustainable adventure tourism.",
+"facts":"The area contains more than 80 species of mammals, hundreds of bird species and unique plant life.",
+"activities":"Expedition trekking, camping, bird watching and rainforest exploration.",
+"tips":"Prepare properly before visiting and respect the protected environment.",
+"ecoScore":100,
+"latitude":4.7417,
+"longitude":116.9167
+},
+
+
+{
+"id":18,
+"name":"Tabin Wildlife Reserve",
+"category":"Wildlife",
+"location":"Lahad Datu, Sabah",
+"image":"https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?w=800",
+"description":"Tabin Wildlife Reserve is one of the largest protected wildlife areas in Sabah. The reserve protects rainforest habitats for endangered species including orangutans, pygmy elephants and various bird species. It offers visitors an authentic eco-tourism experience surrounded by nature.",
+"facts":"Tabin is home to several endangered species and contains important rainforest ecosystems.",
+"activities":"Wildlife safari, jungle trekking, bird watching and mud volcano visits.",
+"tips":"Keep a safe distance from animals and avoid feeding wildlife.",
+"ecoScore":96,
+"latitude":5.2333,
+"longitude":118.3667
+},
+
+
+{
+"id":19,
+"name":"Kinabatangan River",
+"category":"Wildlife & River",
+"location":"Sandakan, Sabah",
+"image":"https://images.unsplash.com/photo-1473445361085-b9a07f55608b?w=800",
+"description":"Kinabatangan River is Sabah's longest river and one of the best places for wildlife observation in Malaysia. The surrounding forests provide important habitats for orangutans, proboscis monkeys, elephants and many bird species.",
+"facts":"The Kinabatangan floodplain is one of the richest wildlife areas in Southeast Asia.",
+"activities":"River cruise, wildlife photography, bird watching and nature tours.",
+"tips":"Respect wildlife habitats and choose responsible tour operators.",
+"ecoScore":95,
+"latitude":5.5167,
+"longitude":118.3667
+},
+
+
+{
+"id":20,
+"name":"Bohey Dulang Island",
+"category":"Island",
+"location":"Semporna, Sabah",
+"image":"https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800",
+"description":"Bohey Dulang Island is a stunning island destination famous for its turquoise waters and breathtaking hilltop viewpoint. Located within Tun Sakaran Marine Park, the island offers spectacular views of surrounding islands and marine ecosystems.",
+"facts":"The island was formed from an ancient volcanic crater.",
+"activities":"Hiking, photography, snorkelling and island exploration.",
+"tips":"Protect marine areas and avoid leaving waste on the island.",
+"ecoScore":94,
+"latitude":4.6167,
+"longitude":118.6167
+},
+
+
+{
+"id":21,
+"name":"Mataking Island",
+"category":"Island",
+"location":"Semporna, Sabah",
+"image":"https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800",
+"description":"Mataking Island is a peaceful tropical island known for its beautiful beaches, coral reefs and marine biodiversity. The island combines luxury tourism with environmental conservation efforts to protect surrounding marine ecosystems.",
+"facts":"Mataking is famous for underwater biodiversity and its unique underwater post office.",
+"activities":"Diving, snorkelling, beach activities and marine photography.",
+"tips":"Avoid touching coral and support sustainable marine tourism.",
+"ecoScore":93,
+"latitude":4.5667,
+"longitude":118.9500
+},
+
+
+{
+"id":22,
+"name":"Lankayan Island",
+"category":"Island",
+"location":"Sandakan, Sabah",
+"image":"https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800",
+"description":"Lankayan Island is a remote tropical island known for its peaceful environment, clear waters and rich marine life. The island is also involved in turtle conservation programs that support marine protection.",
+"facts":"The island is an important nesting area for sea turtles.",
+"activities":"Diving, snorkelling, turtle watching and relaxation.",
+"tips":"Protect beaches and never disturb nesting turtles.",
+"ecoScore":96,
+"latitude":6.5000,
+"longitude":117.9167
+},
+
+
+{
+"id":23,
+"name":"Tawau Hills Park",
+"category":"Nature Park",
+"location":"Tawau, Sabah",
+"image":"https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800",
+"description":"Tawau Hills Park is a protected rainforest area featuring waterfalls, hot springs, volcanic landscapes and rich biodiversity. The park provides important conservation areas while offering recreational activities for visitors.",
+"facts":"The park protects Mount Magdalena and one of the world's tallest tropical rainforest trees.",
+"activities":"Hiking, picnics, waterfall visits and nature walks.",
+"tips":"Keep the park clean and follow hiking safety guidelines.",
+"ecoScore":90,
+"latitude":4.3667,
+"longitude":117.8833
+},
+
+
+{
+"id":24,
+"name":"Sabah Tea Garden",
+"category":"Agriculture",
+"location":"Ranau, Sabah",
+"image":"https://images.unsplash.com/photo-1597318181409-cf64d0b5d8a7?w=800",
+"description":"Sabah Tea Garden is a beautiful organic tea plantation surrounded by rainforest and mountain views. The destination promotes sustainable agriculture and provides visitors with opportunities to learn about tea production.",
+"facts":"It is one of the few organic tea plantations in Malaysia.",
+"activities":"Tea factory tours, nature walks, photography and tea tasting.",
+"tips":"Support local sustainable agricultural products.",
+"ecoScore":91,
+"latitude":5.8500,
+"longitude":117.0000
+},
+
+
+{
+"id":25,
+"name":"Monsopiad Cultural Village",
+"category":"Culture",
+"location":"Penampang, Sabah",
+"image":"https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=800",
+"description":"Monsopiad Cultural Village introduces visitors to the history, traditions and lifestyle of the Kadazan-Dusun people. The village provides cultural performances, traditional activities and educational experiences about Sabah's indigenous heritage.",
+"facts":"The village is named after Monsopiad, a legendary Kadazan warrior.",
+"activities":"Cultural performances, traditional games, heritage tours and local food experiences.",
+"tips":"Respect cultural traditions and local community practices.",
+"ecoScore":85,
+"latitude":5.9000,
+"longitude":116.1000
+},
+
+{
+"id":26,
+"name":"Pulau Tiga",
+"category":"Island",
+"location":"Kuala Penyu, Sabah",
+"image":"https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800",
+"description":"Pulau Tiga is a beautiful tropical island located off the west coast of Sabah. The island is famous for its untouched beaches, clear waters and natural volcanic landscape. It became well known as the filming location for the first season of the reality television series Survivor. Today, Pulau Tiga is a popular destination for visitors seeking nature, relaxation and marine adventures.",
+"facts":"Pulau Tiga was formed by volcanic activity and is part of the Pulau Tiga Park protected area.",
+"activities":"Snorkelling, diving, hiking, beach activities and mud volcano visits.",
+"tips":"Protect marine life, avoid plastic waste and respect the protected environment.",
+"ecoScore":90,
+"latitude":5.7267,
+"longitude":115.6500
+},
+
+{
+"id":27,
+"name":"Manukan Island",
+"category":"Island",
+"location":"Kota Kinabalu, Sabah",
+"image":"https://images.unsplash.com/photo-1540202404-a2f29016b523?w=800",
+"description":"Manukan Island is one of the most popular islands within Tunku Abdul Rahman Marine Park. It offers beautiful white sandy beaches, crystal clear water and colourful coral reefs. The island provides visitors with opportunities to enjoy marine activities while experiencing Sabah's coastal biodiversity.",
+"facts":"Manukan Island is the second largest island in Tunku Abdul Rahman Marine Park.",
+"activities":"Swimming, snorkelling, diving, island hopping and beach relaxation.",
+"tips":"Do not damage coral reefs and always dispose of waste properly.",
+"ecoScore":92,
+"latitude":6.0167,
+"longitude":116.0167
+},
+
+{
+"id":28,
+"name":"Sapi Island",
+"category":"Island",
+"location":"Kota Kinabalu, Sabah",
+"image":"https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=800",
+"description":"Sapi Island is a small tropical island famous for its clear water, coral reefs and beautiful beaches. Located near Kota Kinabalu, it is a favourite destination for families and adventure travellers looking for marine experiences close to the city.",
+"facts":"The island is part of a protected marine park that supports coral and marine conservation.",
+"activities":"Snorkelling, diving, parasailing, swimming and photography.",
+"tips":"Avoid feeding marine animals and protect underwater ecosystems.",
+"ecoScore":91,
+"latitude":6.0000,
+"longitude":115.9500
+},
+
+{
+"id":29,
+"name":"Gaya Island",
+"category":"Island",
+"location":"Kota Kinabalu, Sabah",
+"image":"https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=800",
+"description":"Gaya Island is the largest island in Tunku Abdul Rahman Marine Park and features tropical rainforest, beaches and marine ecosystems. The island combines nature conservation with sustainable tourism activities.",
+"facts":"Gaya Island contains rich rainforest habitats and diverse wildlife.",
+"activities":"Jungle trekking, snorkelling, kayaking and nature exploration.",
+"tips":"Respect local communities and avoid disturbing wildlife.",
+"ecoScore":93,
+"latitude":6.0500,
+"longitude":115.9500
+},
+
+{
+"id":30,
+"name":"Lok Kawi Wildlife Park",
+"category":"Wildlife",
+"location":"Kota Kinabalu, Sabah",
+"image":"https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?w=800",
+"description":"Lok Kawi Wildlife Park is a conservation and educational centre that showcases Sabah's wildlife. The park provides opportunities for visitors to learn about local animals while supporting wildlife awareness and conservation efforts.",
+"facts":"The park houses various species including Bornean elephants, orangutans and local wildlife.",
+"activities":"Wildlife viewing, educational tours and photography.",
+"tips":"Do not disturb animals and follow park guidelines.",
+"ecoScore":88,
+"latitude":5.8480,
+"longitude":116.0000
+},
+
+{
+"id":31,
+"name":"Sabah State Museum",
+"category":"Culture & Heritage",
+"location":"Kota Kinabalu, Sabah",
+"image":"https://images.unsplash.com/photo-1564399579883-451a5d44ec08?w=800",
+"description":"Sabah State Museum is an important cultural institution that preserves the history, heritage and traditions of Sabah. Visitors can explore exhibitions about indigenous cultures, archaeology, natural history and local lifestyles.",
+"facts":"The museum complex includes galleries, a heritage village and cultural displays.",
+"activities":"Museum visits, cultural learning and historical exploration.",
+"tips":"Respect museum rules and preserve cultural heritage.",
+"ecoScore":82,
+"latitude":5.9440,
+"longitude":116.0730
+},
+
+{
+"id":32,
+"name":"Signal Hill Observatory Platform",
+"category":"Viewpoint",
+"location":"Kota Kinabalu, Sabah",
+"image":"https://images.unsplash.com/photo-1470214304380-aadaedcfff1b?w=800",
+"description":"Signal Hill Observatory Platform is the highest viewpoint in Kota Kinabalu city. It offers panoramic views of the city skyline, islands and the South China Sea. The location is popular among visitors looking for scenic photography spots.",
+"facts":"It provides one of the best views overlooking Kota Kinabalu city.",
+"activities":"Photography, sightseeing and sunset viewing.",
+"tips":"Keep the area clean and respect other visitors.",
+"ecoScore":78,
+"latitude":5.9850,
+"longitude":116.0760
+},
+
+{
+"id":33,
+"name":"Atkinson Clock Tower",
+"category":"Heritage",
+"location":"Kota Kinabalu, Sabah",
+"image":"https://images.unsplash.com/photo-1569949381669-ecf31ae8e613?w=800",
+"description":"Atkinson Clock Tower is one of the oldest surviving landmarks in Kota Kinabalu. Built during the British colonial period, it represents an important part of Sabah's historical identity and heritage.",
+"facts":"The clock tower was built in 1902 and remains a historical symbol of Kota Kinabalu.",
+"activities":"Historical tours, photography and city exploration.",
+"tips":"Help preserve historical landmarks by respecting the site.",
+"ecoScore":80,
+"latitude":5.9814,
+"longitude":116.0736
+},
+
+{
+"id":34,
+"name":"Klias Wetland",
+"category":"Wetland & Wildlife",
+"location":"Beaufort, Sabah",
+"image":"https://images.unsplash.com/photo-1473445361085-b9a07f55608b?w=800",
+"description":"Klias Wetland is a protected mangrove ecosystem famous for wildlife observation and river cruises. The area provides important habitats for proboscis monkeys, birds and other wetland species.",
+"facts":"Klias Wetland is one of the best places in Sabah to observe proboscis monkeys in their natural habitat.",
+"activities":"River cruise, wildlife watching, bird photography and nature tours.",
+"tips":"Avoid making loud noises and respect wildlife habitats.",
+"ecoScore":94,
+"latitude":5.3500,
+"longitude":115.7000
+},
+
+{
+"id":35,
+"name":"Kota Kinabalu Wetland Centre",
+"category":"Nature Conservation",
+"location":"Kota Kinabalu, Sabah",
+"image":"https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800",
+"description":"Kota Kinabalu Wetland Centre is an urban mangrove conservation area that protects important ecosystems within the city. It provides environmental education and promotes awareness about wetland conservation.",
+"facts":"The centre protects mangrove forests that support many bird and aquatic species.",
+"activities":"Nature walks, bird watching and environmental education.",
+"tips":"Stay on walking paths and avoid disturbing wildlife.",
+"ecoScore":90,
+"latitude":5.9950,
+"longitude":116.0800
+},
+
+{
+"id":36,
+"name":"Kiulu White Water Rafting",
+"category":"Adventure",
+"location":"Kiulu, Sabah",
+"image":"https://images.unsplash.com/photo-1530866495561-507c9e0e7f5a?w=800",
+"description":"Kiulu White Water Rafting is one of Sabah's most popular adventure tourism activities. Located in the peaceful countryside of Tamparuli, the Kiulu River offers a safe and enjoyable rafting experience surrounded by beautiful natural landscapes. The activity supports local tourism operators and provides income opportunities for rural communities.",
+"facts":"Kiulu River is suitable for beginners and families because it features gentle rapids and scenic surroundings.",
+"activities":"White water rafting, river sightseeing, team activities and outdoor adventures.",
+"tips":"Follow safety instructions, wear proper equipment and respect the river environment.",
+"ecoScore":88,
+"latitude":6.1500,
+"longitude":116.3500
+},
+
+{
+"id":37,
+"name":"Madai Cave",
+"category":"Cave & Nature",
+"location":"Kunak, Sabah",
+"image":"https://images.unsplash.com/photo-1605365070249-8b58a9a3e2f0?w=800",
+"description":"Madai Cave is an important natural and cultural heritage site in Sabah. The limestone cave system is famous for its edible bird nest harvesting tradition and provides a unique connection between nature, local communities and sustainable resource management.",
+"facts":"Madai Cave has been used by local communities for hundreds of years to collect edible bird nests.",
+"activities":"Cave exploration, cultural learning and nature photography.",
+"tips":"Respect local traditions and avoid damaging cave formations.",
+"ecoScore":86,
+"latitude":4.6500,
+"longitude":118.1500
+},
+
+{
+"id":38,
+"name":"Kipungit Waterfall",
+"category":"Waterfall",
+"location":"Ranau, Sabah",
+"image":"https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=800",
+"description":"Kipungit Waterfall is a beautiful natural attraction located near Poring Hot Spring. Surrounded by tropical rainforest, the waterfall offers visitors a peaceful environment to relax and enjoy Sabah's natural beauty.",
+"facts":"The waterfall is located within the protected rainforest area near Kinabalu Park.",
+"activities":"Hiking, swimming, nature photography and relaxation.",
+"tips":"Keep the waterfall area clean and avoid damaging plants.",
+"ecoScore":90,
+"latitude":6.0400,
+"longitude":116.7100
+},
+
+{
+"id":39,
+"name":"Langanan Waterfall",
+"category":"Waterfall",
+"location":"Ranau, Sabah",
+"image":"https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=800",
+"description":"Langanan Waterfall is one of Sabah's hidden natural attractions located within the rainforest area near Poring. The journey to the waterfall provides visitors with an exciting trekking experience through tropical forest landscapes.",
+"facts":"The waterfall requires a challenging jungle trek, making it suitable for adventure travellers.",
+"activities":"Jungle trekking, waterfall exploration and nature photography.",
+"tips":"Prepare suitable hiking equipment and travel with experienced guides.",
+"ecoScore":92,
+"latitude":6.0500,
+"longitude":116.7300
+},
+
+{
+"id":40,
+"name":"Rafflesia Information Centre",
+"category":"Nature",
+"location":"Tambunan, Sabah",
+"image":"https://images.unsplash.com/photo-1497250681960-ef046c08a56e?w=800",
+"description":"Rafflesia Information Centre provides visitors with knowledge about Sabah's famous Rafflesia flower and rainforest conservation. The centre promotes environmental education and highlights the importance of protecting rare plant species.",
+"facts":"The Rafflesia is one of the largest flowers in the world and is native to Southeast Asian rainforests.",
+"activities":"Nature walks, learning about plants and rainforest exploration.",
+"tips":"Avoid touching rare plants and follow conservation guidelines.",
+"ecoScore":93,
+"latitude":5.7000,
+"longitude":116.3500
+},
+
+{
+"id":41,
+"name":"Tambunan Rafflesia Centre",
+"category":"Nature & Conservation",
+"location":"Tambunan, Sabah",
+"image":"https://images.unsplash.com/photo-1497250681960-ef046c08a56e?w=800",
+"description":"Tambunan Rafflesia Centre is a conservation and educational destination dedicated to protecting Sabah's unique flora. Visitors can learn about rainforest ecosystems and the conservation efforts to protect the rare Rafflesia flower.",
+"facts":"Tambunan is one of the areas where Rafflesia flowers naturally grow in Sabah.",
+"activities":"Nature trails, plant observation and educational tours.",
+"tips":"Follow guides and avoid disturbing natural habitats.",
+"ecoScore":94,
+"latitude":5.6700,
+"longitude":116.3700
+},
+
+{
+"id":42,
+"name":"Crocker Range Park",
+"category":"National Park",
+"location":"Keningau, Sabah",
+"image":"https://images.unsplash.com/photo-1511497584788-876760111969?w=800",
+"description":"Crocker Range Park is Sabah's largest protected terrestrial park. The park protects mountain ecosystems, forests and wildlife while providing opportunities for eco-tourism, research and environmental education.",
+"facts":"The park covers a large mountainous area between the west coast and interior regions of Sabah.",
+"activities":"Hiking, camping, bird watching and nature exploration.",
+"tips":"Respect protected areas and minimise environmental impact.",
+"ecoScore":96,
+"latitude":5.4500,
+"longitude":116.0500
+},
+
+{
+"id":43,
+"name":"Keningau",
+"category":"Town & Culture",
+"location":"Keningau, Sabah",
+"image":"https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=800",
+"description":"Keningau is an important town located in the interior region of Sabah. Known for its cultural heritage, traditional communities and surrounding natural attractions, Keningau provides visitors with an authentic experience of local Sabah life.",
+"facts":"Keningau is one of Sabah's oldest settlements and has strong indigenous cultural influences.",
+"activities":"Cultural visits, local food exploration and nature trips.",
+"tips":"Support local businesses and respect community traditions.",
+"ecoScore":82,
+"latitude":5.3333,
+"longitude":116.1667
+},
+
+{
+"id":44,
+"name":"Dragon Inn Floating Resort",
+"category":"Unique Stay",
+"location":"Semporna, Sabah",
+"image":"https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800",
+"description":"Dragon Inn Floating Resort is a unique accommodation experience built above the waters of Semporna. Surrounded by beautiful marine scenery, it provides visitors with a memorable stay while exploring nearby islands and diving destinations.",
+"facts":"The resort is built on stilts above the sea and reflects traditional coastal living.",
+"activities":"Marine sightseeing, island hopping, diving and relaxation.",
+"tips":"Choose environmentally responsible activities and reduce waste.",
+"ecoScore":85,
+"latitude":4.4800,
+"longitude":118.6100
+},
+
+{
+"id":45,
+"name":"Tun Sakaran Marine Park",
+"category":"Marine Park",
+"location":"Semporna, Sabah",
+"image":"https://images.unsplash.com/photo-1544551763-77ef2d0cfc6c?w=800",
+"description":"Tun Sakaran Marine Park is one of Sabah's most beautiful marine conservation areas. Located near Semporna, the park contains islands, coral reefs and important marine habitats. It supports biodiversity conservation while promoting sustainable marine tourism.",
+"facts":"The marine park includes several islands including Bohey Dulang and Bodgaya Island.",
+"activities":"Diving, snorkelling, hiking and island exploration.",
+"tips":"Protect coral reefs, avoid marine pollution and support conservation programs.",
+"ecoScore":97,
+"latitude":4.6167,
+"longitude":118.6167
+},
+
+{
+"id":76,
+"name":"Mantanani Island",
+"category":"Island",
+"location":"Kota Belud, Sabah",
+"image":"https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800",
+"description":"Mantanani Island is a beautiful group of islands located near Kota Belud, Sabah. Known for its crystal-clear waters, white sandy beaches and peaceful environment, the island is a popular destination for marine tourism. The area supports sustainable tourism through responsible diving activities and marine conservation awareness.",
+"facts":"Mantanani Island is famous for its blue waters and is a popular location for spotting marine life including turtles.",
+"activities":"Snorkelling, diving, island hopping, kayaking and beach activities.",
+"tips":"Protect coral reefs, avoid plastic waste and respect marine ecosystems.",
+"ecoScore":93,
+"latitude":6.7000,
+"longitude":116.3500
+},
+
+{
+"id":77,
+"name":"Dinawan Island",
+"category":"Island",
+"location":"Kinarut, Sabah",
+"image":"https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=800",
+"description":"Dinawan Island is a peaceful tropical island located near Kinarut. The island offers beautiful beaches, clear waters and a relaxing atmosphere away from busy city areas. It is suitable for visitors looking for nature experiences and sustainable island tourism.",
+"facts":"Dinawan Island is known for its calm beaches and beautiful sunset views.",
+"activities":"Snorkelling, swimming, kayaking and beach relaxation.",
+"tips":"Keep the island clean and protect marine life.",
+"ecoScore":88,
+"latitude":5.8000,
+"longitude":115.9000
+},
+
+{
+"id":78,
+"name":"Usukan Cove",
+"category":"Marine Tourism",
+"location":"Kota Belud, Sabah",
+"image":"https://images.unsplash.com/photo-1544550285-f813152fb2fd?w=800",
+"description":"Usukan Cove is a marine tourism destination located along the coast of Kota Belud. The area is recognised for its diving sites, coral reefs and underwater biodiversity. It provides opportunities for responsible marine exploration.",
+"facts":"Usukan Cove contains several diving locations with diverse marine species.",
+"activities":"Scuba diving, snorkelling, fishing and marine photography.",
+"tips":"Follow responsible diving practices and avoid damaging coral.",
+"ecoScore":90,
+"latitude":6.3500,
+"longitude":116.4500
+},
+
+{
+"id":79,
+"name":"Kawa Kawa River Cruise",
+"category":"Wildlife",
+"location":"Kota Belud, Sabah",
+"image":"https://images.unsplash.com/photo-1473445361085-b9a07f55608b?w=800",
+"description":"Kawa Kawa River Cruise provides visitors with an eco-tourism experience through Sabah's mangrove ecosystem. The river is surrounded by natural habitats where visitors can observe proboscis monkeys, birds and other wildlife.",
+"facts":"The area is one of the important habitats for proboscis monkeys in Sabah.",
+"activities":"River cruise, wildlife watching, bird photography and sunset viewing.",
+"tips":"Avoid disturbing animals and maintain quiet during wildlife observation.",
+"ecoScore":94,
+"latitude":6.3500,
+"longitude":116.4500
+},
+
+{
+"id":80,
+"name":"Bongawan Wetland",
+"category":"Wetland Conservation",
+"location":"Bongawan, Sabah",
+"image":"https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800",
+"description":"Bongawan Wetland is a natural mangrove area that supports biodiversity and environmental conservation. The wetland ecosystem provides important habitats for birds, marine life and other wildlife species.",
+"facts":"The wetland is famous for its mangrove forests and wildlife observation activities.",
+"activities":"River cruise, bird watching, photography and nature tours.",
+"tips":"Respect wetland habitats and avoid pollution.",
+"ecoScore":92,
+"latitude":5.5500,
+"longitude":115.9500
+},
+
+{
+"id":81,
+"name":"Puu Jih Shih Temple",
+"category":"Culture & Heritage",
+"location":"Sandakan, Sabah",
+"image":"https://images.unsplash.com/photo-1564399579883-451a5d44ec08?w=800",
+"description":"Puu Jih Shih Temple is one of Sandakan's most famous cultural landmarks. Located on a hill overlooking the city, the temple features beautiful architecture and provides visitors with insights into Sabah's multicultural heritage.",
+"facts":"The temple offers panoramic views of Sandakan town and the sea.",
+"activities":"Cultural visits, photography and sightseeing.",
+"tips":"Respect religious practices and maintain appropriate behaviour.",
+"ecoScore":80,
+"latitude":5.8500,
+"longitude":118.1000
+},
+
+{
+"id":82,
+"name":"Batu Tulug Archaeological Site",
+"category":"Heritage",
+"location":"Kinabatangan, Sabah",
+"image":"https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=800",
+"description":"Batu Tulug Archaeological Site is a historical destination featuring ancient wooden coffins placed inside limestone caves. The site provides valuable information about the traditions and history of indigenous communities in Sabah.",
+"facts":"The wooden coffins are estimated to be hundreds of years old.",
+"activities":"Heritage exploration, cave visits and cultural learning.",
+"tips":"Preserve historical sites and follow visitor guidelines.",
+"ecoScore":85,
+"latitude":5.4500,
+"longitude":118.5000
+},
+
+{
+"id":83,
+"name":"Kota Belud Tamu Market",
+"category":"Culture",
+"location":"Kota Belud, Sabah",
+"image":"https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800",
+"description":"Kota Belud Tamu Market is a traditional market showcasing Sabah's local culture and community lifestyle. Visitors can experience traditional foods, handicrafts and products from local farmers.",
+"facts":"The market is famous for showcasing the culture of the Bajau and local communities.",
+"activities":"Shopping, cultural exploration and trying local food.",
+"tips":"Support local sellers and respect local traditions.",
+"ecoScore":82,
+"latitude":6.3500,
+"longitude":116.4300
+},
+
+{
+"id":84,
+"name":"Sabah State Mosque",
+"category":"Culture & Heritage",
+"location":"Kota Kinabalu, Sabah",
+"image":"https://images.unsplash.com/photo-1564769625905-50e93615e769?w=800",
+"description":"Sabah State Mosque is an important Islamic architectural landmark in Kota Kinabalu. The mosque represents Sabah's cultural identity and attracts visitors interested in architecture and heritage.",
+"facts":"The mosque is one of the largest mosques in Sabah.",
+"activities":"Architecture viewing, photography and cultural visits.",
+"tips":"Respect mosque rules and dress appropriately.",
+"ecoScore":80,
+"latitude":5.9330,
+"longitude":116.0500
+},
+
+{
+"id":85,
+"name":"Kokol Hill",
+"category":"Highland & Viewpoint",
+"location":"Kota Kinabalu, Sabah",
+"image":"https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800",
+"description":"Kokol Hill is a scenic highland destination offering breathtaking views of Kota Kinabalu city, surrounding islands and the South China Sea. The cool atmosphere and beautiful landscapes make it popular among nature lovers and photographers.",
+"facts":"Kokol Hill is one of the best viewpoints near Kota Kinabalu.",
+"activities":"Photography, camping, sightseeing and enjoying sunset views.",
+"tips":"Keep the area clean and respect the natural environment.",
+"ecoScore":88,
+"latitude":6.0500,
+"longitude":116.1500
+},
+
+{
+"id":86,
+"name":"Babagon Water Resort",
+"category":"Nature & Recreation",
+"location":"Penampang, Sabah",
+"image":"https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=800",
+"description":"Babagon Water Resort is a nature-based recreation destination located near Babagon Dam. Surrounded by greenery and freshwater landscapes, the area provides visitors with a peaceful environment for relaxation and outdoor activities.",
+"facts":"Babagon Dam is an important water resource area in Sabah.",
+"activities":"Picnic, camping, fishing, swimming and nature activities.",
+"tips":"Keep the area clean and protect the surrounding environment.",
+"ecoScore":85,
+"latitude":5.8500,
+"longitude":116.1700
+},
+
+{
+"id":87,
+"name":"Tagal Tinopikon Park",
+"category":"Eco Tourism",
+"location":"Penampang, Sabah",
+"image":"https://images.unsplash.com/photo-1473445361085-b9a07f55608b?w=800",
+"description":"Tagal Tinopikon Park is a community-based eco-tourism destination that combines river conservation with local culture. The tagal system protects fish populations while allowing visitors to experience traditional conservation practices.",
+"facts":"The tagal system is a traditional community-based river conservation method in Sabah.",
+"activities":"Fish spa, river activities, cultural experiences and nature walks.",
+"tips":"Follow community rules and respect conservation areas.",
+"ecoScore":95,
+"latitude":5.8000,
+"longitude":116.1500
+},
+
+{
+"id":88,
+"name":"Sabah Agriculture Park",
+"category":"Agro Tourism",
+"location":"Tenom, Sabah",
+"image":"https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=800",
+"description":"Sabah Agriculture Park is an educational tourism destination showcasing Sabah's agricultural diversity. Visitors can explore plant collections, gardens and agricultural research areas while learning about sustainable farming.",
+"facts":"The park contains various tropical plant collections and agricultural demonstrations.",
+"activities":"Garden tours, photography, plant education and family activities.",
+"tips":"Respect plants and follow visitor guidelines.",
+"ecoScore":90,
+"latitude":5.1167,
+"longitude":115.9500
+},
+
+{
+"id":89,
+"name":"Tenom Coffee Valley",
+"category":"Agro Tourism",
+"location":"Tenom, Sabah",
+"image":"https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=800",
+"description":"Tenom Coffee Valley introduces visitors to Sabah's coffee culture and local agricultural products. The destination provides knowledge about coffee production while promoting local farmers and sustainable agriculture.",
+"facts":"Tenom is widely known as one of Sabah's main coffee-producing areas.",
+"activities":"Coffee tasting, farm visits and learning about coffee production.",
+"tips":"Support local agricultural products and businesses.",
+"ecoScore":87,
+"latitude":5.1167,
+"longitude":115.9500
+},
+
+{
+"id":90,
+"name":"Murug Turug Eco Tourism Centre",
+"category":"Eco Tourism",
+"location":"Ranau, Sabah",
+"image":"https://images.unsplash.com/photo-1448375240586-882707db888b?w=800",
+"description":"Murug Turug Eco Tourism Centre is a natural attraction surrounded by rainforest landscapes. It offers visitors an opportunity to enjoy waterfalls, rivers and traditional village experiences.",
+"facts":"The centre promotes community-based tourism and nature conservation.",
+"activities":"Hiking, swimming, camping and nature exploration.",
+"tips":"Avoid littering and respect local communities.",
+"ecoScore":91,
+"latitude":6.0500,
+"longitude":116.7000
+},
+
+{
+"id":91,
+"name":"Batu Punggul",
+"category":"Adventure",
+"location":"Nabawan, Sabah",
+"image":"https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800",
+"description":"Batu Punggul is a unique limestone mountain formation located in southern Sabah. It is known for its challenging climb, natural beauty and cultural significance among local communities.",
+"facts":"Batu Punggul is considered one of Sabah's unique adventure destinations.",
+"activities":"Mountain climbing, trekking, photography and nature exploration.",
+"tips":"Hire experienced guides and prepare suitable hiking equipment.",
+"ecoScore":89,
+"latitude":4.7000,
+"longitude":116.3000
+},
+
+{
+"id":92,
+"name":"Long Pasia",
+"category":"Culture & Nature",
+"location":"Sipitang, Sabah",
+"image":"https://images.unsplash.com/photo-1511497584788-876760111969?w=800",
+"description":"Long Pasia is a remote village destination known for its untouched forests, traditional culture and natural attractions. The area provides visitors with authentic community experiences and rainforest adventures.",
+"facts":"Long Pasia is home to indigenous communities with strong cultural traditions.",
+"activities":"Jungle trekking, cultural visits, camping and bird watching.",
+"tips":"Respect local customs and protect the rainforest.",
+"ecoScore":96,
+"latitude":4.4000,
+"longitude":115.7000
+},
+
+{
+"id":93,
+"name":"Sipitang Esplanade",
+"category":"Coastal Tourism",
+"location":"Sipitang, Sabah",
+"image":"https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800",
+"description":"Sipitang Esplanade is a coastal attraction offering beautiful seaside views and a relaxing atmosphere. It is a popular location for visitors to enjoy sunsets and experience local coastal life.",
+"facts":"Sipitang is known as the southern gateway of Sabah.",
+"activities":"Walking, photography, sightseeing and enjoying sunsets.",
+"tips":"Keep coastal areas clean and avoid pollution.",
+"ecoScore":80,
+"latitude":5.0833,
+"longitude":115.5500
+},
+
+{
+"id":94,
+"name":"Sabah Cultural Centre",
+"category":"Culture",
+"location":"Penampang, Sabah",
+"image":"https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=800",
+"description":"Sabah Cultural Centre promotes and preserves the diverse cultural heritage of Sabah. Visitors can learn about traditional performances, music, dances and indigenous lifestyles.",
+"facts":"Sabah has more than 30 indigenous ethnic groups with unique traditions.",
+"activities":"Cultural performances, exhibitions and heritage learning.",
+"tips":"Respect cultural practices and traditions.",
+"ecoScore":85,
+"latitude":5.9000,
+"longitude":116.0800
+},
+
+{
+"id":95,
+"name":"Kudat Marina",
+"category":"Coastal Tourism",
+"location":"Kudat, Sabah",
+"image":"https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=800",
+"description":"Kudat Marina is a coastal destination located near the northern tip of Sabah. The area offers beautiful sea views and access to nearby beaches and marine attractions.",
+"facts":"Kudat is famous for its coastline and traditional Rungus culture.",
+"activities":"Boating, sightseeing, fishing and photography.",
+"tips":"Protect marine environments and avoid waste pollution.",
+"ecoScore":84,
+"latitude":6.8833,
+"longitude":116.8500
+},
+
+{
+"id":96,
+"name":"Bavanggazo Longhouse",
+"category":"Indigenous Culture",
+"location":"Kudat, Sabah",
+"image":"https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=800",
+"description":"Bavanggazo Longhouse provides visitors with an opportunity to experience the traditional lifestyle of the Rungus community. The destination showcases indigenous architecture, handicrafts and cultural practices.",
+"facts":"The Rungus people are known for their traditional longhouse communities.",
+"activities":"Cultural tours, traditional food experiences and handicraft learning.",
+"tips":"Respect local culture and ask permission before taking photos.",
+"ecoScore":90,
+"latitude":6.9000,
+"longitude":116.8500
+},
+
+{
+"id":97,
+"name":"Rungus Longhouse",
+"category":"Culture & Heritage",
+"location":"Kudat, Sabah",
+"image":"https://images.unsplash.com/photo-1518005020951-eccb494ad742?w=800",
+"description":"Rungus Longhouse represents the traditional lifestyle of the indigenous Rungus community in Sabah. Visitors can discover traditional architecture, customs and daily activities.",
+"facts":"The Rungus community is famous for preserving traditional cultural practices.",
+"activities":"Cultural tours, traditional meals and handicraft activities.",
+"tips":"Support local communities through responsible tourism.",
+"ecoScore":91,
+"latitude":6.9000,
+"longitude":116.8500
+},
+
+{
+"id":98,
+"name":"Pulau Mantanani Besar",
+"category":"Island",
+"location":"Kota Belud, Sabah",
+"image":"https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=800",
+"description":"Pulau Mantanani Besar is the main island of the Mantanani island group. It features beautiful beaches, clear waters and rich marine biodiversity suitable for eco-friendly tourism activities.",
+"facts":"The island is known as a diving and marine conservation destination.",
+"activities":"Diving, snorkelling, island tours and beach activities.",
+"tips":"Protect coral reefs and marine animals.",
+"ecoScore":93,
+"latitude":6.7000,
+"longitude":116.3500
+},
+
+{
+"id":99,
+"name":"Pulau Mataking Kecil",
+"category":"Island",
+"location":"Semporna, Sabah",
+"image":"https://images.unsplash.com/photo-1544551763-77ef2d0cfc6c?w=800",
+"description":"Pulau Mataking Kecil is a beautiful island near Semporna known for its clear waters and marine biodiversity. It provides visitors with peaceful island experiences and excellent diving opportunities.",
+"facts":"The area is famous for coral reefs and underwater biodiversity.",
+"activities":"Diving, snorkelling, swimming and marine photography.",
+"tips":"Practice responsible diving and protect marine habitats.",
+"ecoScore":95,
+"latitude":4.6000,
+"longitude":118.9500
+},
+
+{
+"id":100,
+"name":"Lokan River",
+"category":"Nature & Wildlife",
+"location":"Keningau, Sabah",
+"image":"https://images.unsplash.com/photo-1433086966358-54859d0ed716?w=800",
+"description":"Lokan River is a natural attraction surrounded by Sabah's tropical landscapes. The river environment provides opportunities for nature activities and relaxation away from urban areas.",
+"facts":"The river area supports local biodiversity and natural ecosystems.",
+"activities":"Nature exploration, photography, river activities and relaxation.",
+"tips":"Maintain cleanliness and protect natural habitats.",
+"ecoScore":88,
+"latitude":5.3333,
+"longitude":116.1667
+}
+]

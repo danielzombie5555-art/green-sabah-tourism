@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Eco Calculator | Green Sabah Explorer</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+    <link rel="icon" type="image/png" href="images/logo.png">
+</head>
+
+<body>
+
+<header class="navbar">
+
+<div class="logo">
+
+<img src="images/logo.png">
+
+<h2>Green Sabah Explorer</h2>
+
+</div>
+
+<nav>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="destinations.html">Destinations</a></li>
+
+<li><a href="planner.html">Planner</a></li>
+
+<li><a href="eco-calculator.html" class="active">Eco Calculator</a></li>
+
+<li><a href="about.html">About Sabah</a></li>
+
+<li><a href="favourites.html">Favourite ❤️</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+
+<section class="page-header">
+
+<h1>Eco Travel Calculator</h1>
+
+<p>
+
+Estimate the carbon footprint of your journey and receive
+
+recommendations for greener travel.
+
+</p>
+
+</section>
+
+
+<main class="calculator-page">
+
+<div class="calculator">
+
+<h2>Calculate Your Carbon Footprint</h2>
+
+<div class="calculator-form">
+
+<div class="form-group">
+
+<label>Transportation</label>
+
+<select id="transport">
+
+<option value="250">Flight</option>
+
+<option value="120">Car</option>
+
+<option value="70">Bus</option>
+
+<option value="40">Train</option>
+
+<option value="0">Walking / Bicycle</option>
+
+</select>
+
+</div>
+
+<div class="form-group">
+
+<label>Distance (KM)</label>
+
+<input
+type="number"
+id="distance"
+placeholder="Example: 150">
+
+</div>
+
+<div class="form-group">
+
+<label>Number of Travellers</label>
+
+<input
+type="number"
+id="people"
+value="1">
+
+</div>
+
+<button
+id="calculateBtn"
+class="calculate-btn">
+
+Calculate Carbon Footprint
+
+</button>
+
+</div>
+
+
+<div
+id="calculator-result"
+class="calculator-result">
+
+<h2>Your Result Will Appear Here</h2>
+
+</div>
+
+</div>
+
+</main>
+
+<footer>
+
+<h3>Green Sabah Explorer</h3>
+
+<p>
+
+Travel sustainably and protect Sabah's natural beauty.
+
+</p>
+
+</footer>
+
+<script src="js/eco-calculator.js"></script>
+
+</body>
+
+</html>

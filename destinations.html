@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Explore sustainable tourism destinations throughout Sabah."
+    >
+
+    <title>Destinations | Green Sabah Explorer</title>
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+    <link rel="icon" type="image/png" href="images/logo.png">
+</head>
+
+<body>
+
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+
+    <header class="navbar">
+
+        <div class="logo">
+
+            <img
+                src="images/logo.png"
+                alt="Green Sabah Explorer logo"
+            >
+
+            <h2>Green Sabah Explorer</h2>
+
+        </div>
+
+        <nav>
+
+            <ul class="nav-links">
+
+                <li>
+                    <a href="index.html">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="destinations.html"
+                        class="active"
+                    >
+                        Destinations
+                    </a>
+                </li>
+
+                <li>
+                    <a href="planner.html">
+                        Planner
+                    </a>
+                </li>
+
+                <li>
+                    <a href="eco-calculator.html">
+                        Eco Calculator
+                    </a>
+                </li>
+
+                <li>
+                    <a href="about.html">
+                        About Sabah
+                    </a>
+                </li>
+
+                <li>
+                    <a href="favourites.html">
+                        Favourite ❤️
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- =========================
+         PAGE HEADER
+    ========================== -->
+
+    <section class="page-header">
+
+        <h1>
+            Explore Sabah
+        </h1>
+
+        <p>
+            Discover natural attractions, islands,
+            wildlife, cultural villages and sustainable
+            tourism destinations throughout Sabah.
+        </p>
+
+    </section>
+
+
+    <!-- =========================
+         DESTINATION SECTION
+    ========================== -->
+
+    <main class="destination-page">
+
+        <h1>
+            Sabah Destinations
+        </h1>
+
+        <p class="section-subtitle">
+
+            Search and discover unique attractions
+            across Sabah.
+
+        </p>
+
+
+        <!-- SEARCH -->
+
+        <div class="smart-search-wrapper">
+
+    <div class="smart-search-box">
+
+        <span class="search-icon">🔍</span>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search destination, category or location..."
+            autocomplete="off"
+        >
+
+        <button
+            type="button"
+            id="clearSearch"
+            class="clear-search-button"
+            aria-label="Clear search"
+        >
+            ✕
+        </button>
+
+    </div>
+
+    <div class="search-tools">
+
+        <select id="categoryFilter">
+            <option value="all">All Categories</option>
+            <option value="Attractions">Attractions</option>
+            <option value="Nature and Wildlife">Nature & Wildlife</option>
+            <option value="Islands and Beaches">Islands & Beaches</option>
+            <option value="Culture and Heritage">Culture & Heritage</option>
+            <option value="Cities and Towns">Cities & Towns</option>
+            <option value="Traditional Foods">Traditional Foods</option>
+            <option value="National Parks">National Parks</option>
+            <option value="Waterfalls and Caves">Waterfalls & Caves</option>
+        </select>
+
+        <span id="result-count">
+            0 destinations found
+        </span>
+
+    </div>
+
+    <div class="quick-search-tags">
+        <button type="button" data-search="Kundasang">
+            Kundasang
+        </button>
+
+        <button type="button" data-search="Island">
+            Islands
+        </button>
+
+        <button type="button" data-search="Wildlife">
+            Wildlife
+        </button>
+
+        <button type="button" data-search="Culture">
+            Culture
+        </button>
+
+        <button type="button" data-search="Beach">
+            Beaches
+        </button>
+    </div>
+
+</div>
+
+        <!-- DESTINATION CARDS -->
+
+        <section
+            id="destination-container"
+            class="cards"
+        >
+
+            <div class="loading">
+
+                Loading Sabah destinations...
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        <h3>
+            Green Sabah Explorer
+        </h3>
+
+        <p>
+            Smart Sustainable Tourism Platform for Sabah
+        </p>
+
+        <p>
+            Explore responsibly and protect Sabah's
+            natural and cultural heritage.
+        </p>
+
+        <p>
+            © 2026 Green Sabah Explorer
+        </p>
+
+    </footer>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script src="js/image-resolver.js" defer></script>
+    <script src="js/destinations.js" defer></script>
+
+
+</body>
+</html>

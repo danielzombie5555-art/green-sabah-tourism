@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Trip Planner | Green Sabah Explorer</title>
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+    <link rel="icon" type="image/png" href="images/logo.png">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <div class="logo">
+
+            <img
+                src="images/logo.png"
+                alt="Green Sabah Explorer logo"
+            >
+
+            <h2>Green Sabah Explorer</h2>
+
+        </div>
+
+        <nav>
+
+            <ul class="nav-links">
+
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="destinations.html">
+                        Destinations
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="planner.html"
+                        class="active"
+                    >
+                        Planner
+                    </a>
+                </li>
+
+                <li>
+                    <a href="eco-calculator.html">
+                        Eco Calculator
+                    </a>
+                </li>
+
+                <li>
+                    <a href="about.html">
+                        About Sabah
+                    </a>
+                </li>
+
+                <li>
+                    <a href="favourites.html">
+                        Favourite ❤️
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- PAGE HEADER -->
+
+    <section class="page-header">
+
+        <h1>Sabah Trip Planner</h1>
+
+        <p>
+            Create a simple travel itinerary based on
+            your interests, location and trip duration.
+        </p>
+
+    </section>
+
+
+    <!-- PLANNER -->
+
+    <main class="planner-page">
+
+        <section class="planner-container">
+
+            <div class="planner-introduction">
+
+                <h2>Plan Your Sustainable Journey</h2>
+
+                <p>
+                    Select your preferred location,
+                    category and number of travel days.
+                    The planner will recommend destinations
+                    from the Green Sabah database.
+                </p>
+
+            </div>
+
+
+            <form
+                id="plannerForm"
+                class="planner-input"
+            >
+
+                <!-- LOCATION -->
+
+                <div class="form-group">
+
+                    <label for="plannerLocation">
+                        Preferred Location
+                    </label>
+
+                    <select id="plannerLocation">
+
+                        <option value="all">
+                            All Sabah
+                        </option>
+
+                        <option value="Kota Kinabalu">
+                            Kota Kinabalu
+                        </option>
+
+                        <option value="Kundasang">
+                            Kundasang
+                        </option>
+
+                        <option value="Ranau">
+                            Ranau
+                        </option>
+
+                        <option value="Semporna">
+                            Semporna
+                        </option>
+
+                        <option value="Sandakan">
+                            Sandakan
+                        </option>
+
+                        <option value="Lahad Datu">
+                            Lahad Datu
+                        </option>
+
+                        <option value="Tawau">
+                            Tawau
+                        </option>
+
+                        <option value="Kudat">
+                            Kudat
+                        </option>
+
+                        <option value="Kota Belud">
+                            Kota Belud
+                        </option>
+
+                        <option value="Penampang">
+                            Penampang
+                        </option>
+
+                        <option value="Tenom">
+                            Tenom
+                        </option>
+
+                        <option value="Keningau">
+                            Keningau
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- CATEGORY -->
+
+                <div class="form-group">
+
+                    <label for="plannerCategory">
+                        Travel Interest
+                    </label>
+
+                    <select id="plannerCategory">
+
+                        <option value="all">
+                            All Categories
+                        </option>
+
+                        <option value="Island">
+                            Islands and Beaches
+                        </option>
+
+                        <option value="Wildlife">
+                            Wildlife
+                        </option>
+
+                        <option value="Culture">
+                            Culture and Heritage
+                        </option>
+
+                        <option value="Nature">
+                            Nature
+                        </option>
+
+                        <option value="Rainforest">
+                            Rainforest
+                        </option>
+
+                        <option value="Adventure">
+                            Adventure
+                        </option>
+
+                        <option value="Marine">
+                            Marine Tourism
+                        </option>
+
+                        <option value="Agro">
+                            Agro Tourism
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- DAYS -->
+
+                <div class="form-group">
+
+                    <label for="plannerDays">
+                        Number of Days
+                    </label>
+
+                    <select id="plannerDays">
+
+                        <option value="1">1 Day</option>
+                        <option value="2">2 Days</option>
+                        <option value="3" selected>
+                            3 Days
+                        </option>
+                        <option value="4">4 Days</option>
+                        <option value="5">5 Days</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- ECO LEVEL -->
+
+                <div class="form-group">
+
+                    <label for="plannerEco">
+                        Minimum Eco Score
+                    </label>
+
+                    <select id="plannerEco">
+
+                        <option value="0">
+                            Any Eco Score
+                        </option>
+
+                        <option value="80">
+                            80 and above
+                        </option>
+
+                        <option value="85">
+                            85 and above
+                        </option>
+
+                        <option value="90" selected>
+                            90 and above
+                        </option>
+
+                        <option value="95">
+                            95 and above
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    id="generateTrip"
+                    class="generate-btn"
+                >
+                    Generate Trip
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- RESULTS -->
+
+        <section
+            id="plannerResults"
+            class="planner-results"
+        >
+
+            <div class="planner-empty-state">
+
+                <h2>Your Itinerary Will Appear Here</h2>
+
+                <p>
+                    Complete the form and select
+                    Generate Trip.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>Green Sabah Explorer</h3>
+
+        <p>
+            Smart Sustainable Tourism Platform for Sabah
+        </p>
+
+        <p>
+            Travel responsibly and support local communities.
+        </p>
+
+        <p>© 2026 Green Sabah Explorer</p>
+
+    </footer>
+
+
+    <script src="js/image-resolver.js"></script>
+<script src="js/planner.js"></script>
+
+</body>
+</html>

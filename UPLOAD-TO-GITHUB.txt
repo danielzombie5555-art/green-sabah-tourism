@@ -1,0 +1,18 @@
+GREEN SABAH TOURISM — GITHUB PAGES READY
+
+IMPORTANT: Keep this folder structure. Do not upload all files as a flat list.
+
+Correct structure:
+- index.html
+- css/style.css
+- js/*.js
+- data/destinations.json
+- images/logo.png
+- assets/sabah-video.mp4
+
+Recommended method:
+1. Extract this ZIP.
+2. Open the Green-Sabah-Tourism folder in VS Code.
+3. Commit and push the whole folder using Git.
+4. In GitHub Pages choose main and /(root).
+5. Wait for the green deployment check, then hard-refresh Chrome with Ctrl+F5.

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Green Sabah Explorer</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+    <link rel="icon" type="image/png" href="images/logo.png">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">
+    <img src="images/logo.png" alt="Logo">
+    <h2>Green Sabah Explorer</h2>
+  </div>
+
+  <nav>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="destinations.html">Destinations</a></li>
+      <li><a href="planner.html">Planner</a></li>
+      <li><a href="eco-calculator.html">Eco Calculator</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="favourites.html">Favourite ❤️</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <video autoplay muted loop playsinline>
+    <source src="assets/sabah-video.mp4" type="video/mp4">
+  </video>
+
+  <div class="hero-overlay">
+    <h1>Explore Sabah Naturally</h1>
+    <p>Discover sustainable tourism destinations across Sabah.</p>
+
+    <div class="hero-buttons">
+      <a href="destinations.html" class="btn">Explore Destinations</a>
+      <a href="planner.html" class="btn secondary">Plan My Trip</a>
+    </div>
+
+    <div class="search-box">
+      <input 
+        id="homeSearch" 
+        type="text" 
+        placeholder="Search destination..."
+        >
+      <button onclick="searchDestination()">
+        Search
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="weather-section">
+
+<div id="weather"></div>
+
+</section>
+
+<section class="featured">
+  <h2>Featured Sustainable Destinations</h2>
+  <div id="featured-container" class="cards"></div>
+  <a class="btn" href="destinations.html">View All Destinations</a>
+</section>
+
+<section class="statistics">
+  <h2>Sabah Tourism Statistics</h2>
+  <div class="stats-container">
+    <div class="stat-box"><h1 class="counter" data-target="100">0</h1><p>Destinations</p></div>
+    <div class="stat-box"><h1 class="counter" data-target="35">0</h1><p>Nature Attractions</p></div>
+    <div class="stat-box"><h1 class="counter" data-target="25">0</h1><p>Districts</p></div>
+    <div class="stat-box"><h1 class="counter" data-target="95">0</h1><p>Eco Score</p></div>
+  </div>
+</section>
+
+<section class="map-section">
+  <h2>Explore Sabah Map</h2>
+  <div id="map"></div>
+</section>
+
+<section class="tips">
+<h2>Sustainability Tips</h2>
+<div class="cards">
+<div class="card"><h3>♻ Reduce Plastic</h3><p>Carry a reusable bottle and bag.</p></div>
+<div class="card"><h3>🚌 Use Public Transport</h3><p>Reduce carbon emissions.</p></div>
+<div class="card"><h3>🛍 Support Locals</h3><p>Buy local crafts and food.</p></div>
+</div>
+</section>
+
+<footer>
+<h3>Green Sabah Explorer</h3>
+<p>Smart Sustainable Tourism Platform for Sabah</p>
+<p>© 2026 Green Sabah Explorer</p>
+</footer>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="js/image-resolver.js"></script>
+<script src="js/main.js"></script>
+<script src="js/weather.js"></script>
+</body>
+</html>

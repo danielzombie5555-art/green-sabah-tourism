@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Favourites | Green Sabah Explorer</title>
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+    <link rel="icon" type="image/png" href="images/logo.png">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <div class="logo">
+
+            <img
+                src="images/logo.png"
+                alt="Green Sabah Explorer logo"
+            >
+
+            <h2>Green Sabah Explorer</h2>
+
+        </div>
+
+        <nav>
+
+            <ul class="nav-links">
+
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="destinations.html">
+                        Destinations
+                    </a>
+                </li>
+
+                <li>
+                    <a href="planner.html">
+                        Planner
+                    </a>
+                </li>
+
+                <li>
+                    <a href="eco-calculator.html">
+                        Eco Calculator
+                    </a>
+                </li>
+
+                <li>
+                    <a href="about.html">
+                        About Sabah
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="favourites.html"
+                        class="active"
+                    >
+                        Favourite ❤️
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- PAGE HEADER -->
+
+    <section class="page-header">
+
+        <h1>My Favourite Destinations</h1>
+
+        <p>
+            View and manage the Sabah destinations
+            saved in your favourite list.
+        </p>
+
+    </section>
+
+
+    <!-- FAVOURITES CONTENT -->
+
+    <main class="favourites-page">
+
+        <section class="favourites-toolbar">
+
+            <div>
+
+                <h2>Saved Destinations</h2>
+
+                <p id="favourite-count">
+                    0 destinations saved
+                </p>
+
+            </div>
+
+            <button
+                type="button"
+                id="clearFavouritesButton"
+                class="clear-favourites-button"
+            >
+                Clear All Favourites
+            </button>
+
+        </section>
+
+
+        <section
+            id="favourites-container"
+            class="favourites-grid"
+        >
+
+            <div class="loading">
+                Loading favourite destinations...
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>Green Sabah Explorer</h3>
+
+        <p>
+            Smart Sustainable Tourism Platform for Sabah
+        </p>
+
+        <p>
+            Save destinations and plan a responsible journey.
+        </p>
+
+        <p>© 2026 Green Sabah Explorer</p>
+
+    </footer>
+
+
+    <script src="js/image-resolver.js"></script>
+<script src="js/favourites.js"></script>
+
+</body>
+</html>
